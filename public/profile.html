@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мой профиль</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Заполните ваш профиль</h1>
+    <form id="profileForm">
+      <label>Имя:</label>
+      <input type="text" id="name" required>
+      
+      <label>Возраст:</label>
+      <input type="number" id="age" required>
+      
+      <label>Профессия:</label>
+      <input type="text" id="profession" required>
+      
+      <label>Опыт работы (лет):</label>
+      <input type="number" id="experience" required>
+      
+      <label>Образование:</label>
+      <select id="education" required>
+        <option value="school">Среднее</option>
+        <option value="bachelor">Бакалавр</option>
+        <option value="master">Магистр</option>
+        <option value="phd">PhD</option>
+      </select>
+      
+      <label>Общительность (1-10):</label>
+      <input type="number" id="sociability" min="1" max="10" required>
+      
+      <fieldset>
+        <legend>Увлечения:</legend>
+        <!-- Генерируется скриптом -->
+        <div id="hobbiesContainer"></div>
+      </fieldset>
+      
+      <button type="submit">Сохранить профиль</button>
+    </form>
+  </div>
+  
+  <script src="js/profile.js"></script>
+</body>
+</html>

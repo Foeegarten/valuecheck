@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "404381ad-edad-493a-96c8-513e1430a7e9",
+      "email": "foeegarten@gmail.com",
+      "password": "$2a$10$aNSXWky.Xx2vMvhn8vEwQ.neRY48hQBA5gi9W4kbEo.gZiODSIX5O",
+      "profile": {
+        "name": "Глеб",
+        "age": 20,
+        "profession": "Программист",
+        "experience": 24,
+        "education": "bachelor",
+        "sociability": 5,
+        "hobbies": [
+          "Программирование",
+          "Спорт",
+          "Готовка",
+          "Садоводство",
+          "Игры",
+          "Рыбалка",
+          "Волонтерство",
+          "Трейдинг"
+        ],
+        "value": 1000
+      },
+      "friends": [
+        "0904f0e9-7c37-44dc-a7af-824b34ea2fce"
+      ],
+      "friendRequests": [],
+      "activities": []
+    },
+    {
+      "id": "0904f0e9-7c37-44dc-a7af-824b34ea2fce",
+      "email": "agranat20@gmail.com",
+      "password": "$2a$10$sLBoMmB1tr2dnZAy5G.SY.Kh0QwqljgjFY5N6hJESFG7rF3RRfHvm",
+      "profile": {
+        "name": "Тест",
+        "age": 20,
+        "profession": "Нет",
+        "experience": 20,
+        "education": "school",
+        "sociability": 5,
+        "hobbies": [
+          "Книги",
+          "Путешествия",
+          "Трейдинг"
+        ],
+        "value": 3000
+      },
+      "friends": [
+        "404381ad-edad-493a-96c8-513e1430a7e9"
+      ],
+      "friendRequests": [
+        {
+          "id": "9a7a1a26-42f0-49c1-b6cb-c6bf0b0af59e",
+          "from": "404381ad-edad-493a-96c8-513e1430a7e9",
+          "fromEmail": "foeegarten@gmail.com",
+          "status": "accepted",
+          "date": "2025-08-07T12:25:45.781Z"
+        }
+      ],
+      "activities": []
+    }
+  ]
+}

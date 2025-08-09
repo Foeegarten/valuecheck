@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Личный кабинет</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Ваша стоимость: <span id="userValue">0</span> ₽</h1>
+    <nav>
+      <a href="dashboard.html">Профиль</a>
+      <a href="activities.html">Активности</a>
+      <a href="friends.html">Друзья</a>
+    </nav>
+  </header>
+  
+  <div class="container">
+    <div class="profile-card">
+      <h2 id="userName"></h2>
+      <div class="stats">
+        <p>Возраст: <span id="userAge"></span></p>
+        <p>Профессия: <span id="userProfession"></span></p>
+        <p>Опыт: <span id="userExperience"></span></p>
+      </div>
+      
+      <div class="hobbies">
+        <h3>Увлечения:</h3>
+        <div id="hobbiesList"></div>
+      </div>
+      
+      <div class="recent-activities">
+        <h3>Последние активности:</h3>
+        <ul id="activitiesList"></ul>
+      </div>
+    </div>
+  </div>
+  
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
